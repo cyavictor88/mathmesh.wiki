@@ -21,3 +21,6 @@
         }
     
         return finalVertices;
+
+
+{positions:any[],indices:any[]}
